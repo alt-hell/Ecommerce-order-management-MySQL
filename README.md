@@ -208,4 +208,5 @@ Section 7 of `04_queries.sql` must return **no rows**.
 - Developed and verified with a MySQL-compatible engine (MariaDB 10.11) in strict mode (`ONLY_FULL_GROUP_BY`, `STRICT_TRANS_TABLES`) with zero errors. All syntax used is standard MySQL 8.0.
 
 ## Author
+### Sohail Ansari
 Built as a SQL portfolio project. Feel free to fork, extend (e.g. add `reviews`, `coupons`, `inventory_movements` tables) and open a pull request.
